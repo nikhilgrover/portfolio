@@ -26,75 +26,109 @@ export interface ResumeData {
 }
 
 export const RESUME_DATA: ResumeData = {
-  summary: "Senior Software Engineer and Systems Architect with 8+ years of experience engineering high-concurrency distributed systems, real-time data pipelines, and low-latency streaming infrastructure. Proven track record architecting event-driven backends handling millions of events daily with sub-50ms latency, designing resilient edge delivery systems, and driving senior-level system design standards.",
+  summary: "Full Stack Developer and Technical Lead with 9 years of professional engineering experience architecting high-scale consumer and enterprise systems at Amazon (Ads, Kuiper, Halo), Cisco, and T-Mobile. Proven track record leading cross-functional technical initiatives from AI chatbot ad integration and satellite network services to distributed backend microservices contributing $50M in revenue.",
   
   competencies: [
-    "Distributed Systems Architecture",
-    "Real-Time Streaming & Telemetry (WebSockets, WebRTC, Redis Streams)",
-    "High-Throughput Microservices (Go, Java, Node.js/TypeScript)",
-    "Binary Serialization & Compression (Protocol Buffers, FlatBuffers)",
-    "Edge Delivery & Caching (CDN, Nginx, CloudFront, Firebase)",
-    "Concurrency Primitives & Lock-Free Data Structures",
-    "Staff-Level System Design & Architectural Governance"
+    "Full-Stack Web & Mobile Architecture (React Native, SwiftUI, TypeScript)",
+    "Distributed Backend Microservices (Java, Python, AWS CDK, Kafka, Akka Streams)",
+    "Generative AI & LLM Workflow Automation (Claude, Kiro, Prompt Engineering)",
+    "Cloud Infrastructure & Experimentation Platforms (AWS S3, ECS, CloudFront)",
+    "Embedded Systems, IoT & Real-Time Firmware (CircuitPython, CoreNFC, Screen Time API)",
+    "Engineering Leadership, Mentorship & SCRUM Master (Agile/Sprint Optimization)"
   ],
 
   experience: [
     {
-      id: "exp-1",
-      role: "Senior Distributed Systems Engineer",
-      company: "Distributed Tech & Real-Time Infrastructure",
+      id: "amazon-ads",
+      role: "Software Engineer — Full Stack Developer & Technical Lead",
+      company: "Amazon Ads (Sponsored Brands)",
       location: "New York, NY",
-      period: "2022 — Present",
+      period: "Dec 2024 — Present",
       type: "Full-time",
-      description: "Leading the architecture and execution of high-throughput real-time telemetry platforms, streaming audio ingestion pipelines, and event-driven distributed backends.",
+      description: "Technical Lead driving generative AI shopping integrations, multi-million dollar audience segment bidding, and experimentation infrastructure for high-visibility top-of-search ad formats.",
       achievements: [
-        "Architected an end-to-end real-time transit telemetry platform processing live GTFS-Realtime Protocol Buffer streams for 496 subway station platforms, achieving 88.8% payload size reduction compared to JSON REST alternatives.",
-        "Engineered PulseVoice, a low-latency speech streaming platform combining client-side circular ring buffers, Voice Activity Detection (VAD), and Redis 7 Streams with sub-50ms glass-to-glass latency.",
-        "Designed edge routing topology utilizing Nginx reverse proxies and CloudFront edge CDN to coalesce 30s wayside sensor polling, maintaining O(1) origin load under heavy concurrent user spikes.",
-        "Mentored junior and mid-level engineers on distributed systems fundamentals, thread-safe memory models, and Staff-level System Design Interview (SDI) preparation."
+        "Worked across organizations to integrate Alexa for Shopping (formerly Rufus) into brand-forward, top of search ads, enabling a brand-driven chatbot continuation experience.",
+        "Conducted technical interviews for internal and external Software Development Engineer (SDE) candidates across Amazon.",
+        "Optimized a recurring operational process using an AI-driven workflow, reducing ticket resolution time by 95%.",
+        "Implemented a solution to enable pre-built audience segment bidding for vendors and sellers on Amazon. The initial launch rolled out a segment targeting new-to-brand shoppers, with flexibility to onboard newer segments in at most 5 developer days, contributing to $50M in revenue.",
+        "Built an S3 configuration-based experimentation platform which allows for line-item updates to experimental ads in minutes."
       ],
-      skills: ["Go", "TypeScript", "Node.js", "Redis 7 Streams", "WebSockets", "Protocol Buffers", "Docker", "Nginx", "Firebase"]
+      skills: ["Claude", "Kiro", "Java", "Python", "AWS CDK", "TypeScript", "Markdown"]
     },
     {
-      id: "exp-2",
-      role: "Software Engineer — Backend & Real-Time Platforms",
-      company: "Enterprise Cloud Platforms",
-      location: "New York, NY",
-      period: "2019 — 2022",
+      id: "project-kuiper",
+      role: "Software Engineer — Full Stack Developer",
+      company: "Project Kuiper (Amazon)",
+      location: "Redmond, WA / Remote",
+      period: "Sep 2023 — Dec 2024",
       type: "Full-time",
-      description: "Designed and scaled backend microservices, pub/sub messaging infrastructure, and real-time collaborative applications for distributed enterprise customers.",
+      description: "Rebuilt eCommerce, ISP self-service onboarding, and device firmware communication APIs for Amazon's low Earth orbit (LEO) satellite telecommunications constellation.",
       achievements: [
-        "Built and scaled distributed WebSocket messaging gateway supporting 10,000+ concurrent connections per instance with Redis Pub/Sub multi-node message fanout.",
-        "Implemented high-throughput Token Bucket and Sliding Window rate limiting algorithms alongside lock-striped TTL caches, sustaining over 1M ops/second with sub-microsecond latency.",
-        "Refactored relational storage pipelines to utilize SQLite Write-Ahead Logging (WAL) and PostgreSQL connection pools, reducing database lock contention by 65%.",
-        "Pioneered automated end-to-end integration test harnesses verifying binary stream synchronization, synthetic 440Hz tone simulation, and network backoff jitter."
+        "Rebuilt Kuiper's eCommerce and Networking service strategy to enable B2B2X sales and self-service onboarding for any ISP.",
+        "Created a localization strategy to be used across the entire Kuiper customer experience organization.",
+        "Mentored multiple junior developers on the team, enabling them to publish ~1 code review every 1.5 days after 2 weeks of ramp-up.",
+        "Served as an intern mentor, overseeing an engineering project to integrate server-side configuration for the Kuiper app.",
+        "Designed and implemented firmware APIs to unblock communication between Kuiper devices and customer interfaces."
       ],
-      skills: ["Java", "Kotlin", "Go", "PostgreSQL", "Redis Pub/Sub", "AWS (EC2, S3, CloudFront)", "Docker", "RESTful APIs"]
+      skills: ["SwiftUI", "ARKit", "RealityKit", "TestFlight", "Rust", "Java"]
     },
     {
-      id: "exp-3",
-      role: "Software Engineer — Systems & Applications",
-      company: "Digital Systems Solutions",
-      location: "New York, NY",
-      period: "2017 — 2019",
+      id: "amazon-halo",
+      role: "Lead Full Stack Developer / SCRUM Master",
+      company: "Amazon Halo",
+      location: "Seattle, WA / New York, NY",
+      period: "Nov 2021 — Sep 2023",
       type: "Full-time",
-      description: "Developed customer-facing web applications, internal tooling, and IoT hardware integration prototypes.",
+      description: "Technical lead and SCRUM master for consumer health metrics, short-form sleep/mindfulness experiences, and backend-driven mobile UI architecture.",
       achievements: [
-        "Engineered physical LED matrix arrivals display on Adafruit MatrixPortal M4 hardware using CircuitPython, delivering real-time transit alerts within strict 192KB micro-controller memory limits.",
-        "Delivered responsive Single Page Applications (SPAs) with modern React, TypeScript, and Tailwind CSS, achieving 98+ Lighthouse performance scores.",
-        "Automated CI/CD pipelines with GitHub Actions, reducing release cycle deployment times from 45 minutes to under 5 minutes."
+        "Integrated short form sleep and mindfulness content into the Halo app, reaching 250+ daily users with average page latency < 200 ms.",
+        "Delivered a feature to move sleep metrics in front of the app paywall to be freely available to all Halo customers.",
+        "Designed a solution to onboard all Halo domains to a presentable dashboard of health metrics to all customers, leveraging a backend-driven model and reducing app deployment SLA from ~2 weeks to ~3 hours.",
+        "Led architectural redesign/refactor of common sleep computation logic, allowing automated test coverage to increase by 5%.",
+        "Optimized SCRUM practices to streamline team rituals, saving ~8 developer hours per sprint.",
+        "Mentored peer engineers on full stack development, design patterns, and engineering best practices."
       ],
-      skills: ["Python", "JavaScript", "React", "CircuitPython", "Git", "Linux / Unix", "CI/CD"]
+      skills: ["React Native", "TypeScript", "Jest", "Python", "Java", "Kotlin", "Brazil", "ECS", "AWS CDK"]
+    },
+    {
+      id: "cisco",
+      role: "Software Engineer — Backend Engineer",
+      company: "Cisco (WebEx Calendar & Signaling)",
+      location: "San Jose, CA / Remote",
+      period: "Sep 2019 — Oct 2021",
+      type: "Full-time",
+      description: "Engineered distributed signaling pipelines, cross-calendar sync services, and collaboration bots for Cisco WebEx enterprise platform.",
+      achievements: [
+        "Developed a feature to obfuscate customer signaling data in EU regions based upon strict Brexit compliance requirements.",
+        "Designed and implemented a unified test suite to eliminate code duplication when testing different calendar providers (Office 365, Google Calendar, WebEx).",
+        "Built a bot to integrate WebEx with Spotify, allowing enterprise meeting participants to play and queue music collaboratively using Spotify URLs/URIs."
+      ],
+      skills: ["Java", "Python", "Docker", "Jenkins", "Akka Streams", "Kafka", "Maven"]
+    },
+    {
+      id: "t-mobile",
+      role: "Software Engineer — Backend Engineer",
+      company: "T-Mobile (eSIM Platform)",
+      location: "Bellevue, WA",
+      period: "Jan 2018 — Aug 2019",
+      type: "Full-time",
+      description: "Engineered core cellular eSIM provisioning systems and event-driven customer notification pipelines across nationwide subscriber services.",
+      achievements: [
+        "Led development of the eSIM provisioning solution for the Samsung Galaxy Watch nationwide commercial launch.",
+        "Managed and modernized legacy infrastructure and CI/CD pipelines for the platform development team.",
+        "Designed and implemented a notification management system for real-time changes in customer data, impacting all T-Mobile.com registered customers."
+      ],
+      skills: ["Java", "Spring", "Docker", "SQL"]
     }
   ],
 
   education: [
     {
-      institution: "State University of New York",
-      degree: "Bachelor of Science in Computer Science",
-      period: "2013 — 2017",
-      location: "New York, USA",
-      honors: "Dean's List • Focus in Distributed Systems & Operating Systems"
+      institution: "University of Washington",
+      degree: "Bachelor of Science in Electrical Engineering",
+      period: "2014 — 2017",
+      location: "Seattle, WA",
+      honors: "B.S. in Electrical Engineering • Focus in Embedded Systems & Software Architecture"
     }
   ]
 };

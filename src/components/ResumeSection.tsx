@@ -37,13 +37,22 @@ export const ResumeSection: React.FC = () => {
           </div>
 
           <div className="flex items-center gap-2.5">
+            <a
+              href="/Nikhil_Grover_Resume.pdf"
+              download="Nikhil_Grover_Resume.pdf"
+              className="flex items-center gap-2 px-4 py-2 rounded-xl bg-amber-400 hover:bg-amber-300 text-zinc-950 font-bold text-xs transition-all shadow-md hover:scale-[1.02]"
+              title="Download official PDF resume directly"
+            >
+              <Download className="w-4 h-4" />
+              <span>Download Official PDF</span>
+            </a>
             <button
               onClick={handlePrint}
               className="flex items-center gap-2 px-4 py-2 rounded-xl bg-zinc-900 hover:bg-zinc-800 border border-zinc-700 text-zinc-200 hover:text-white font-bold text-xs transition-all shadow-sm"
               title="Print clean PDF version of resume"
             >
               <Printer className="w-4 h-4 text-amber-400" />
-              <span>Print / Save as PDF</span>
+              <span>Print View</span>
             </button>
           </div>
         </div>

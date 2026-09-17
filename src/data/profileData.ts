@@ -3,6 +3,7 @@ export interface Profile {
   role: string;
   headline: string;
   bio: string;
+  phone: string;
   aboutLong: string[];
   location: string;
   email: string;
@@ -15,24 +16,25 @@ export interface Profile {
 
 export const PROFILE: Profile = {
   name: "Nikhil Grover",
-  role: "Senior & Staff Software Engineer",
-  headline: "Distributed Systems Architect & Real-Time Telemetry Engineer",
-  bio: "Architecting high-concurrency distributed systems, real-time audio and transit telemetry pipelines, and resilient event-driven architectures.",
+  role: "Full Stack Developer & Technical Lead",
+  headline: "Senior Software Engineer • Amazon Ads, Kuiper & Cisco Veteran",
+  bio: "Full stack developer and technical lead with 9 years of experience architecting large-scale ad systems, streaming satellite ground services, real-time IoT firmware, and low-latency health platforms across Amazon, Cisco, and T-Mobile.",
+  phone: "(425) 988-4101",
   aboutLong: [
-    "I am a Senior Software Engineer with a deep passion for distributed architectures, low-latency streaming protocols, and high-performance engineering. Over the course of my career, I've designed and delivered mission-critical systems that scale to millions of concurrent requests while maintaining strict reliability and sub-second SLAs.",
-    "My recent work focuses on real-time data pipelines—from binary Protocol Buffer ingestion across all 496 NYC subway platforms, to distributed voice dictation architectures powered by Redis 7 Streams, WebSockets, and VAD ring buffers.",
-    "I thrive at the intersection of systems architecture, operational excellence, and developer experience. When I am not building distributed backends, I enjoy creating authentic hardware IoT displays and interactive web experiences."
+    "I am a Full Stack Developer and Technical Lead based in NYC with 9 years of professional engineering experience building high-scale consumer and enterprise systems at Amazon (Ads, Kuiper, Halo), Cisco, and T-Mobile.",
+    "Currently at Amazon Ads (Sponsored Brands), I lead technical initiatives integrating AI chatbots (Alexa for Shopping / Rufus) into brand-forward ad experiences, architecting audience segment bidding that contributed to $50M in revenue, and optimizing operational workflows with AI tools like Claude and Kiro.",
+    "My background spans full-stack web and mobile (TypeScript, React Native, SwiftUI), distributed backend services (Java, Python, AWS CDK, Kafka, Akka Streams), and embedded IoT firmware (CircuitPython, CoreNFC, LED matrix displays)."
   ],
   location: "New York, NY",
   email: "nikhil_ihs@hotmail.com",
   github: "https://github.com/nikhilgrover",
   githubUsername: "nikhilgrover",
-  linkedin: "https://linkedin.com/in/nikhil-grover",
-  status: "Open to Senior / Staff Engineering Roles",
+  linkedin: "https://tinyurl.com/nikgrovlinkedin",
+  status: "Senior Software Engineer • Open to Opportunities",
   stats: [
-    { label: "Engineering Experience", value: "8+ Yrs", helper: "Full lifecycle delivery" },
-    { label: "Telemetry Latency", value: "< 50ms", helper: "Real-time edge streams" },
-    { label: "MTA Feed Coverage", value: "496", helper: "Platforms tracked in real time" },
-    { label: "Architecture Prototypes", value: "5+", helper: "Distributed reference stacks" }
+    { label: "Total Experience", value: "9 YOE", helper: "Amazon, Cisco, T-Mobile" },
+    { label: "Direct Revenue Impact", value: "$50M", helper: "Amazon Ads Segment Bidding" },
+    { label: "Deployment SLA Reduction", value: "2w → 3h", helper: "Backend-driven models" },
+    { label: "Op-Ex Optimization", value: "95%", helper: "AI-driven resolution reduction" }
   ]
 };

@@ -114,10 +114,11 @@ export const TerminalModal: React.FC<TerminalModalProps> = ({ isOpen, onClose })
         output = (
           <div className="space-y-1.5 text-zinc-300">
             <p className="text-amber-400 font-bold">Core Technical Arsenal:</p>
-            <p><span className="text-amber-300 font-bold">Languages:</span> Go, Java, TypeScript, Kotlin, Python, SQL</p>
-            <p><span className="text-amber-300 font-bold">Real-Time:</span> WebSockets, WebRTC (16kHz PCM), Redis 7 Streams, Protocol Buffers</p>
-            <p><span className="text-amber-300 font-bold">Infra &amp; Cloud:</span> Docker Compose, Kubernetes, AWS CloudFront, Firebase, Nginx</p>
-            <p><span className="text-amber-300 font-bold">Storage:</span> PostgreSQL, Redis, SQLite WAL, DynamoDB</p>
+            <p><span className="text-amber-300 font-bold">Languages:</span> Java, Python, Swift, TypeScript, Kotlin, Rust, Go, SQL</p>
+            <p><span className="text-amber-300 font-bold">Mobile &amp; UI:</span> SwiftUI, React Native, React 19, Tailwind CSS, CoreNFC, Screen Time API</p>
+            <p><span className="text-amber-300 font-bold">Cloud &amp; DevOps:</span> AWS (CDK, ECS, S3), Docker, Firebase Hosting, Brazil, Jenkins, CI/CD</p>
+            <p><span className="text-amber-300 font-bold">Distributed &amp; Messaging:</span> Kafka, Akka Streams, Protocol Buffers (GTFS-RT), Redis Streams, WebSockets</p>
+            <p><span className="text-amber-300 font-bold">AI &amp; Tooling:</span> Claude, Kiro, Jest, JUnit, PyTest, MockK, Xcode, TestFlight</p>
           </div>
         );
         break;
@@ -125,10 +126,12 @@ export const TerminalModal: React.FC<TerminalModalProps> = ({ isOpen, onClose })
       case 'experience':
         output = (
           <div className="space-y-1.5 text-zinc-300">
-            <p className="text-amber-400 font-bold">Engineering Track Record:</p>
-            <p>• <span className="text-white font-bold">Senior Distributed Systems Engineer</span> (2022 — Present) &mdash; Real-time telemetry, Redis Streams, Protocol Buffers</p>
-            <p>• <span className="text-white font-bold">Software Engineer &mdash; Real-Time Platforms</span> (2019 — 2022) &mdash; WebSocket gateway scaling, Token Bucket rate limiters</p>
-            <p>• <span className="text-white font-bold">Software Engineer &mdash; Systems</span> (2017 — 2019) &mdash; IoT embedded LED matrix, MicroPython, web SPAs</p>
+            <p className="text-amber-400 font-bold">Engineering Track Record (9 YOE):</p>
+            <p>• <span className="text-white font-bold">Amazon Ads (Sponsored Brands)</span> (Dec 2024 — Present) &mdash; Full Stack Lead: Alexa for Shopping (Rufus), $50M segment bidding, AI ops workflows</p>
+            <p>• <span className="text-white font-bold">Project Kuiper (Amazon)</span> (Sep 2023 — Dec 2024) &mdash; Full Stack: Satellite eCommerce, ISP onboarding, device firmware APIs</p>
+            <p>• <span className="text-white font-bold">Amazon Halo</span> (Nov 2021 — Sep 2023) &mdash; Full Stack Lead / SCRUM Master: Sleep/health content, backend-driven UI, SLA 2w &rarr; 3h</p>
+            <p>• <span className="text-white font-bold">Cisco</span> (Sep 2019 — Oct 2021) &mdash; Backend Engineer: WebEx Calendar/Signaling, Brexit data obfuscation, Spotify bot</p>
+            <p>• <span className="text-white font-bold">T-Mobile</span> (Jan 2018 — Aug 2019) &mdash; Backend Engineer: Samsung Galaxy Watch eSIM, customer notifications</p>
           </div>
         );
         break;

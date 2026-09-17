@@ -1,34 +1,46 @@
 {
   "name": "Nikhil Grover",
-  "title": "Senior & Staff Software Engineer",
-  "specialization": "Distributed Systems & Real-Time Telemetry",
+  "title": "Full Stack Developer & Technical Lead",
+  "experience": "9 Years (Amazon Ads, Project Kuiper, Amazon Halo, Cisco, T-Mobile)",
   "location": "New York, NY",
-  "status": "Open to Senior & Staff Roles",
+  "status": "Senior Software Engineer • Open to Opportunities",
   "contact": {
     "email": "nikhil_ihs@hotmail.com",
+    "phone": "(425) 988-4101",
     "github": "https://github.com/nikhilgrover",
-    "linkedin": "https://linkedin.com/in/nikhil-grover"
+    "linkedin": "https://tinyurl.com/nikgrovlinkedin"
+  },
+  "education": {
+    "institution": "University of Washington",
+    "degree": "Bachelor of Science in Electrical Engineering",
+    "years": "2014 — 2017"
   },
   "featuredProjects": [
     {
       "name": "mta-feed",
-      "summary": "Real-time NYC Subway GTFS Protocol Buffers Telemetry & Rotating Platform Sign",
-      "github": "https://github.com/nikhilgrover/mta-feed"
+      "summary": "Real-time NYC Subway GTFS Protocol Buffers Telemetry & LED Platform Sign with CircuitPython firmware",
+      "github": "https://github.com/nikhilgrover/mta-feed",
+      "liveUrl": "https://mta-feed.web.app"
+    },
+    {
+      "name": "deep-focus",
+      "summary": "Hardware-enforced doom-scrolling friction on iOS using Apple CoreNFC and Screen Time API",
+      "platform": "iOS (SwiftUI & Screen Time ManagedSettings)"
+    },
+    {
+      "name": "amazon-ads-platform",
+      "summary": "Alexa for Shopping (Rufus) ad continuation, AI operational workflows, and $50M audience segment bidding",
+      "tech": ["Java", "Python", "AWS CDK", "Claude", "Kiro"]
+    },
+    {
+      "name": "project-kuiper-services",
+      "summary": "LEO satellite eCommerce/ISP onboarding and terminal device firmware communication APIs",
+      "tech": ["SwiftUI", "ARKit", "RealityKit", "Rust", "Java"]
     },
     {
       "name": "voice-dictation",
       "summary": "Distributed Real-Time Streaming ASR with WebSockets, VAD Ring Buffers, and Redis 7 Streams",
       "github": "https://github.com/nikhilgrover/voice-dictation"
-    },
-    {
-      "name": "realtime-chat",
-      "summary": "High-Concurrency Real-Time Messaging & Collaboration Infrastructure",
-      "github": "https://github.com/nikhilgrover/realtime-chat"
-    },
-    {
-      "name": "arrivals-board",
-      "summary": "Physical Embedded IoT 64x32 RGB LED Matrix Transit Display with CircuitPython",
-      "github": "https://github.com/nikhilgrover/arrivals-board"
     }
   ]
 }

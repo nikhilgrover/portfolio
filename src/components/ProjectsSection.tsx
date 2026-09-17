@@ -20,10 +20,10 @@ export const ProjectsSection: React.FC = () => {
   const categories = [
     'ALL',
     'Real-Time Telemetry',
+    'Mobile & iOS',
     'Distributed Systems',
-    'Audio & AI',
     'IoT & Hardware',
-    'Algorithms'
+    'Audio & AI'
   ];
 
   const filteredProjects = PROJECTS.filter((project) => {

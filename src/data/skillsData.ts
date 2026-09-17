@@ -10,54 +10,55 @@ export interface SkillCategory {
 
 export const SKILL_CATEGORIES: SkillCategory[] = [
   {
-    title: "Backend & Systems Languages",
+    title: "Programming Languages",
     skills: [
-      { name: "Go (Golang)", level: "Advanced", years: "5+ yrs", description: "Goroutines, channels, low-latency network servers" },
-      { name: "Java", level: "Expert", years: "8+ yrs", description: "JVM internals, concurrency, lock striping, Spring Boot" },
-      { name: "TypeScript / Node.js", level: "Expert", years: "7+ yrs", description: "Event loop, streams, Express, Fastify, type safety" },
-      { name: "Kotlin", level: "Advanced", years: "4+ yrs", description: "Coroutines, functional patterns, Android & backend" },
-      { name: "Python", level: "Advanced", years: "6+ yrs", description: "Data scripting, CircuitPython/IoT, FastAPI, PyTorch" },
-      { name: "SQL", level: "Expert", years: "8+ yrs", description: "Complex indexing, query plans, WAL tuning" }
+      { name: "Java", level: "Expert", years: "9 yrs", description: "JVM internals, concurrency, Spring, microservices, Brazil" },
+      { name: "Python", level: "Expert", years: "8 yrs", description: "Backend APIs, AI workflows, PyTest, CircuitPython hardware" },
+      { name: "Swift / SwiftUI", level: "Advanced", years: "4 yrs", description: "SwiftUI, ARKit, RealityKit, CoreNFC, Screen Time API, TestFlight" },
+      { name: "TypeScript / Node.js", level: "Expert", years: "7 yrs", description: "Full stack web & mobile, asynchronous runtimes, type safety" },
+      { name: "Kotlin", level: "Advanced", years: "4 yrs", description: "Coroutines, Android / Halo platforms, MockK unit testing" },
+      { name: "Rust", level: "Proficient", years: "2 yrs", description: "Memory-safe systems programming, Kuiper device firmware" },
+      { name: "Go", level: "Advanced", years: "4 yrs", description: "Goroutines, channels, high-throughput network daemons" },
+      { name: "SQL", level: "Expert", years: "8 yrs", description: "Relational query optimization, schema migration, index tuning" }
     ]
   },
   {
-    title: "Real-Time & Distributed Systems",
+    title: "Mobile, Web & Frontend Architecture",
     skills: [
-      { name: "WebSockets", level: "Expert", years: "6+ yrs", description: "Binary frames, connection heartbeats, connection scaling" },
-      { name: "WebRTC & Audio", level: "Advanced", years: "3+ yrs", description: "16kHz PCM streaming, VAD algorithms, ring buffers" },
-      { name: "Redis Streams & Pub/Sub", level: "Expert", years: "5+ yrs", description: "Consumer groups, stream fanout, distributed locks" },
-      { name: "Protocol Buffers", level: "Advanced", years: "4+ yrs", description: "Binary proto3, varint serialization, wire efficiency" },
-      { name: "Event-Driven Architecture", level: "Expert", years: "6+ yrs", description: "Idempotency, at-least-once delivery, dead-letter queues" },
-      { name: "Rate Limiting & Caches", level: "Expert", years: "6+ yrs", description: "Token Bucket, Sliding Window, lock-striped LRU/TTL" }
+      { name: "SwiftUI & Apple Frameworks", level: "Advanced", years: "4 yrs", description: "CoreNFC, Screen Time / ManagedSettings, ARKit, RealityKit" },
+      { name: "React Native", level: "Expert", years: "5 yrs", description: "Cross-platform mobile architecture, Amazon Halo health dashboard" },
+      { name: "React 19 & Vite", level: "Expert", years: "7 yrs", description: "Modern React architecture, hooks, concurrent rendering" },
+      { name: "Tailwind CSS", level: "Expert", years: "5 yrs", description: "Modern utility styling, dark mode interfaces, responsive layouts" },
+      { name: "Web Audio API", level: "Advanced", years: "3 yrs", description: "Real-time synthetic chimes, audio synthesis nodes" }
     ]
   },
   {
-    title: "Cloud, Containers & Infrastructure",
+    title: "Cloud Infrastructure & DevOps",
     skills: [
-      { name: "Docker & Compose", level: "Expert", years: "7+ yrs", description: "Multi-stage builds, container networks, volume optimization" },
-      { name: "Kubernetes", level: "Advanced", years: "4+ yrs", description: "Deployments, services, ingress, rolling updates" },
-      { name: "AWS", level: "Advanced", years: "6+ yrs", description: "EC2, S3, CloudFront, ECS, Route 53, IAM" },
-      { name: "Firebase Hosting", level: "Expert", years: "5+ yrs", description: "Global SSD CDN, SPA rewrites, automated SSL" },
-      { name: "Nginx", level: "Advanced", years: "5+ yrs", description: "Reverse proxying, WebSocket upgrades, edge caching" },
-      { name: "CI/CD & GitHub Actions", level: "Expert", years: "6+ yrs", description: "Automated test suites, security scans, automated releases" }
+      { name: "AWS (CDK, ECS, S3)", level: "Expert", years: "7 yrs", description: "Infrastructure as Code (CDK), ECS containers, S3 experimentation" },
+      { name: "Docker", level: "Expert", years: "7 yrs", description: "Multi-stage builds, container isolation, local orchestration" },
+      { name: "Firebase Hosting & CDN", level: "Expert", years: "5 yrs", description: "Global edge CDN, single-page application rewrites, SSL" },
+      { name: "Jenkins & CI/CD", level: "Expert", years: "6 yrs", description: "Automated pipelines, build validation, deployment automation" },
+      { name: "Brazil (Amazon Build System)", level: "Expert", years: "4 yrs", description: "Amazon internal package management, deployments, build pipelines" }
     ]
   },
   {
-    title: "Databases & Storage",
+    title: "Distributed Messaging & Telemetry",
     skills: [
-      { name: "PostgreSQL", level: "Expert", years: "7+ yrs", description: "ACID transactions, JSONB, connection pooling, replication" },
-      { name: "Redis", level: "Expert", years: "7+ yrs", description: "In-memory caching, hyperloglog, bitfields, persistence" },
-      { name: "SQLite (WAL Mode)", level: "Advanced", years: "5+ yrs", description: "Embedded low-latency ACID, concurrency tuning" },
-      { name: "DynamoDB", level: "Advanced", years: "4+ yrs", description: "Single-table design, partition keys, global secondary indexes" }
+      { name: "Kafka & Akka Streams", level: "Advanced", years: "4 yrs", description: "Cisco WebEx signaling, stream processing, Brexit data obfuscation" },
+      { name: "Protocol Buffers", level: "Advanced", years: "4 yrs", description: "MTA GTFS-Realtime binary wire decoding, schema efficiency" },
+      { name: "Redis Streams & Pub/Sub", level: "Advanced", years: "5 yrs", description: "Low-latency stream fanout, consumer groups, cache invalidation" },
+      { name: "WebSockets", level: "Expert", years: "6 yrs", description: "Bidirectional framing, connection lifecycle, sub-50ms glass-to-glass" }
     ]
   },
   {
-    title: "Frontend & Web Technologies",
+    title: "AI, Testing & Developer Tooling",
     skills: [
-      { name: "React 19", level: "Expert", years: "7+ yrs", description: "Hooks, concurrent rendering, state management, memoization" },
-      { name: "Tailwind CSS", level: "Expert", years: "5+ yrs", description: "Utility-first design, responsive layouts, dark theme" },
-      { name: "Vite", level: "Expert", years: "4+ yrs", description: "Rollup bundling, HMR, asset optimization" },
-      { name: "Web Audio API", level: "Advanced", years: "3+ yrs", description: "Oscillators, gain nodes, audio context synthesis" }
+      { name: "Claude & Kiro", level: "Expert", years: "2 yrs", description: "Generative AI workflow automation, 95% ops ticket reduction" },
+      { name: "Jest & PyTest", level: "Expert", years: "7 yrs", description: "Comprehensive test suites, mocking, automated code coverage" },
+      { name: "JUnit & MockK", level: "Expert", years: "8 yrs", description: "Unit & integration test suites across JVM and Kotlin services" },
+      { name: "Xcode & TestFlight", level: "Advanced", years: "4 yrs", description: "iOS app lifecycle, testing distributions, provisioning profiles" },
+      { name: "Shell / Bash", level: "Expert", years: "9 yrs", description: "Automation scripting, CLI tooling, Linux system diagnostics" }
     ]
   }
 ];

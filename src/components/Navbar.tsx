@@ -61,7 +61,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenTerminal }) => {
             </span>
             <span className="text-[10px] text-zinc-400 font-mono leading-tight mt-0.5 flex items-center gap-1.5">
               <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
-              <span>Senior Systems Architect</span>
+              <span>{PROFILE.role}</span>
             </span>
           </div>
         </a>
