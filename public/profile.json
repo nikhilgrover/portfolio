@@ -1,0 +1,34 @@
+{
+  "name": "Nikhil Grover",
+  "title": "Senior & Staff Software Engineer",
+  "specialization": "Distributed Systems & Real-Time Telemetry",
+  "location": "New York, NY",
+  "status": "Open to Senior & Staff Roles",
+  "contact": {
+    "email": "nikhil_ihs@hotmail.com",
+    "github": "https://github.com/nikhilgrover",
+    "linkedin": "https://linkedin.com/in/nikhil-grover"
+  },
+  "featuredProjects": [
+    {
+      "name": "mta-feed",
+      "summary": "Real-time NYC Subway GTFS Protocol Buffers Telemetry & Rotating Platform Sign",
+      "github": "https://github.com/nikhilgrover/mta-feed"
+    },
+    {
+      "name": "voice-dictation",
+      "summary": "Distributed Real-Time Streaming ASR with WebSockets, VAD Ring Buffers, and Redis 7 Streams",
+      "github": "https://github.com/nikhilgrover/voice-dictation"
+    },
+    {
+      "name": "realtime-chat",
+      "summary": "High-Concurrency Real-Time Messaging & Collaboration Infrastructure",
+      "github": "https://github.com/nikhilgrover/realtime-chat"
+    },
+    {
+      "name": "arrivals-board",
+      "summary": "Physical Embedded IoT 64x32 RGB LED Matrix Transit Display with CircuitPython",
+      "github": "https://github.com/nikhilgrover/arrivals-board"
+    }
+  ]
+}
