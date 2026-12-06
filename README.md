@@ -13,12 +13,15 @@ Built with **React 19**, **TypeScript**, **Vite**, and **Tailwind CSS**, optimiz
   - Supports commands: `about`, `projects`, `skills`, `experience`, `contact`, `status`, `clear`, and `sudo`.
   - Arrow key history traversal and full window controls (maximize, minimize, close).
 - 🛠️ **Featured Engineering Showcase**:
-  - Highlights production distributed systems reference implementations:
+  - Highlights production systems, interactive tools, edge infrastructure, and embedded hardware builds:
+    - **DialForge** (`dialforge`): Custom watch builder & mechanical compatibility engine with 2D visualizer, Firestore price scanner, and GCP monitoring.
+    - **Fantasy Football Simulator & Monte Carlo Strategy Lab** (`fantasy-football-simulator`): 15-round snake draft room & 500-season H2H strategy benchmark engine with Box-Muller scoring variance.
+    - **Raspberry Pi 4 GitOps Edge Homelab** (`pi-homelab`): Declarative Docker Compose stack with Caddy reverse proxy, AdGuard Home DNS sinkhole, Uptime Kuma, Dozzle, and Homepage.
+    - **Spotify Car Thing DeskThing & BridgeThing Kiosk** (`car-thing-deskthing`): Universal media controller, macOS hardware macro pad, and 800×480 IPS weather/MTA kiosk on BridgeThing Linux.
+    - **Kindle 11th Gen E-Ink Weather & Transit Station** (`kindle-weather-display`): 300 PPI E-Ink weather & transit dashboard with strict ES5 Firebase kiosk and native `eips` / `rtcwake` framebuffer daemon.
+    - **DocuCraft PDF** (`md-to-pdf`): Split-screen Markdown-to-PDF studio and headless Puppeteer CLI for vector resumes, HLDs, and RFCs.
     - **MTA Real-Time GTFS Telemetry & Overhead Sign** (`mta-feed`): Official MTA GTFS-Realtime Protocol Buffers stream decoder with 88.8% payload compression and rotating LED matrix sign.
     - **PulseVoice: Streaming Speech-to-Text** (`voice-dictation`): 16kHz mono PCM streaming ASR with WebSockets, VAD ring buffers, and Redis 7 Streams.
-    - **Distributed Real-Time Chat Platform** (`realtime-chat`): High-concurrency messaging with Go/Node, WebSockets, and Redis Pub/Sub cluster fanout.
-    - **Adafruit MatrixPortal Transit Arrivals Board** (`arrivals-board`): Embedded IoT hardware device with CircuitPython driving physical 64x32 RGB LED panels.
-    - **High-Throughput Concurrency & Rate Limiting Engine** (`interview-prep`): Token Bucket, Sliding Window, and lock-striped concurrent TTL caches in Java.
 - 📄 **Interactive & Print-Ready Resume**:
   - Detailed chronological career history with bolded impact metrics.
   - One-click **"Print / Save as PDF"** button with custom print stylesheet (`@media print`) that formats an elegant, clutter-free printable document.

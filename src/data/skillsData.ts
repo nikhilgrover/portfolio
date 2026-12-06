@@ -36,8 +36,8 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
     title: "Cloud Infrastructure & DevOps",
     skills: [
       { name: "AWS (CDK, ECS, S3)", level: "Expert", years: "7 yrs", description: "Infrastructure as Code (CDK), ECS containers, S3 experimentation" },
-      { name: "Docker", level: "Expert", years: "7 yrs", description: "Multi-stage builds, container isolation, local orchestration" },
-      { name: "Firebase Hosting & CDN", level: "Expert", years: "5 yrs", description: "Global edge CDN, single-page application rewrites, SSL" },
+      { name: "Docker & Compose", level: "Expert", years: "7 yrs", description: "Multi-stage builds, container isolation, Pi 4 GitOps homelab" },
+      { name: "Firebase (Hosting & Firestore)", level: "Expert", years: "5 yrs", description: "Global edge CDN, Firestore catalog sync, SPA rewrites, SSL" },
       { name: "Jenkins & CI/CD", level: "Expert", years: "6 yrs", description: "Automated pipelines, build validation, deployment automation" },
       { name: "Brazil (Amazon Build System)", level: "Expert", years: "4 yrs", description: "Amazon internal package management, deployments, build pipelines" }
     ]

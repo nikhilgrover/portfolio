@@ -2,7 +2,14 @@ export interface Project {
   id: string;
   title: string;
   tagline: string;
-  category: 'Real-Time Telemetry' | 'Mobile & iOS' | 'Distributed Systems' | 'IoT & Hardware' | 'Audio & AI';
+  category:
+    | 'Full-Stack & Tools'
+    | 'IoT & Hardware'
+    | 'Infrastructure & DevOps'
+    | 'Real-Time Telemetry'
+    | 'Mobile & iOS'
+    | 'Distributed Systems'
+    | 'Audio & AI';
   description: string;
   architectureHighlights: string[];
   technologies: string[];
@@ -13,6 +20,135 @@ export interface Project {
 }
 
 export const PROJECTS: Project[] = [
+  {
+    id: "dialforge",
+    title: "DialForge: Custom Watch Builder & Compatibility Engine",
+    tagline: "Horologically accurate custom watch configurator with mechanical rule validation, 2D visualizer & automated price scanner",
+    category: "Full-Stack & Tools",
+    description: "An open-source custom watchmaking platform inspired by PC Part Picker that guides builders across 7 mechanical and quartz calibers (Seiko NH34/NH35/NH36/NH38, PT5000, VH31, Ronda 515) with real-time mechanical compatibility validation. Combines a concentric animated 2D watch visualizer, 3-tier vendor sourcing matrix, Markdown BOM exports, base64 URL build sharing, and a Cloud Firestore price-scanning pipeline.",
+    architectureHighlights: [
+      "Real-time mechanical rule engine validating pinion arbor diameters, NH34 GMT 5.70mm crystal clearance, crown/dial-feet geometry, ghost-date clicks, and 1-click casing spacer fixes.",
+      "Interactive 2D concentric WatchCanvas rendering live sweeping or ticking hands and flippable exhibition caseback views for decorated rotors and quartz shields.",
+      "Zero-cost Cloud Firestore catalog synced every 6 hours by a headless GitHub Actions supplier scanner with structured Google Cloud Logging telemetry and SLA-breach alerting.",
+      "Unified TypeScript deployment pipeline targeting Firebase Hosting with immutable asset caching, 15%+ deal badging, and automated Nodemailer scan summary reports."
+    ],
+    technologies: ["React 19", "TypeScript", "Vite", "Tailwind CSS", "Firebase Firestore", "Firebase Hosting", "GitHub Actions", "GCP Monitoring"],
+    githubUrl: "https://github.com/nikhilgrover/dialforge",
+    liveUrl: "https://dial-forge.web.app",
+    featured: true,
+    metrics: [
+      { label: "Calibers Supported", value: "7 Movements" },
+      { label: "Catalog Sync", value: "6h CI Cron" },
+      { label: "Vendor Sourcing", value: "3 Vetted Tiers" }
+    ]
+  },
+  {
+    id: "fantasy-football-simulator",
+    title: "Fantasy Football Simulator & Monte Carlo Strategy Lab",
+    tagline: "Interactive 15-round snake draft engine and 500-season Monte Carlo H2H strategy benchmark suite",
+    category: "Full-Stack & Tools",
+    description: "A high-performance fantasy football drafting simulator and full 14-week head-to-head season engine built for evaluating draft philosophies under realistic scoring variance. Pairs an interactive 8/10/12-team snake draft room across Standard, Half-PPR, and Full-PPR formats with a Monte Carlo lab that benchmarks 6 strategies across up to 500 complete simulated seasons.",
+    architectureHighlights: [
+      "Models weekly scoring variance using Box-Muller Gaussian transforms calibrated with position-specific standard deviations for boom/bust receivers and steady-floor backs.",
+      "Monte Carlo strategy lab benchmarking Hero RB, Zero RB, Robust RB, BPA, Elite QB Early, and Elite TE Early across 25–500 seasons with championship and playoff qualification rates.",
+      "Automated weekly start/sit lineup optimizer enforcing NFL bye weeks, balanced round-robin 14-week schedule generation, and Weeks 15–16 single-elimination playoffs.",
+      "Strict TypeScript architecture with 194+ player projections and multi-year historical stats, rookie filtering, expandable starter-vs-starter box scores, and Firebase Hosting."
+    ],
+    technologies: ["React 19", "TypeScript", "Vite", "Tailwind CSS", "Monte Carlo Sim", "Box-Muller Math", "Firebase Hosting", "Oxlint"],
+    githubUrl: "https://github.com/nikhilgrover/fantasy-football-simulator",
+    liveUrl: "https://fantasy-football-sim.web.app",
+    featured: true,
+    metrics: [
+      { label: "Monte Carlo Runs", value: "Up to 500 Seasons" },
+      { label: "Player Database", value: "194+ Players" },
+      { label: "Draft Strategies", value: "6 Benchmarks" }
+    ]
+  },
+  {
+    id: "pi-homelab",
+    title: "Raspberry Pi 4 GitOps Edge Homelab",
+    tagline: "Declarative Docker Compose homelab stack with Caddy TLS, AdGuard DNS sinkhole & full observability",
+    category: "Infrastructure & DevOps",
+    description: "A production-grade, declarative GitOps homelab infrastructure engineered for a Raspberry Pi 4 (256 GB). Consolidates local edge reverse proxying, network-wide DNS ad and telemetry blocking, real-time container log streaming, uptime alerting, and a unified service portal managed through idempotent Makefile and rsync workflows.",
+    architectureHighlights: [
+      "Orchestrates 5 containerized services over an isolated Docker bridge network: Caddy 2 reverse proxy, AdGuard Home DNS sinkhole, Homepage dashboard, Uptime Kuma, and Dozzle.",
+      "Automated SSH provisioning and bootstrap scripts applying Linux kernel microSD endurance tuning (vm.swappiness=10) and bounded Docker log rotation.",
+      "Makefile-driven GitOps CLI (copy-key, bootstrap, sync, deploy, status, logs) enabling repeatable remote rollouts and live CPU/memory/container diagnostics.",
+      "Central ecosystem hub monitoring the Kindle Weather Display 24/7 via Uptime Kuma and exposing live host metrics to the Car Thing DeskThing companion."
+    ],
+    technologies: ["Docker Compose", "Caddy", "AdGuard Home", "Uptime Kuma", "Dozzle", "Homepage", "Bash / Makefile", "Raspberry Pi OS"],
+    githubUrl: "https://github.com/nikhilgrover/pi-homelab",
+    featured: true,
+    metrics: [
+      { label: "Stack Services", value: "5 Containers" },
+      { label: "DNS Protection", value: "Network-Wide" },
+      { label: "Deployment Model", value: "GitOps Makefile" }
+    ]
+  },
+  {
+    id: "car-thing-deskthing",
+    title: "Spotify Car Thing DeskThing & BridgeThing Kiosk",
+    tagline: "Repurposed Superbird hardware transformed into a desktop media controller, macro pad & 800×480 IPS kiosk",
+    category: "IoT & Hardware",
+    description: "Transforms discontinued Spotify Car Thing (Superbird) hardware running BridgeThing mainline Linux into a high-utility desktop companion. Combines universal media playback controls, tactile rotary dial and hardware preset macOS macros, and a live 800×480 IPS dashboard displaying Brooklyn weather and real-time NYC MTA subway arrivals.",
+    architectureHighlights: [
+      "Integrates @bridgething/client SDK for universal track metadata, album art, progress scrubbing, and playback controls across Spotify, YouTube, Apple Music, and Podcasts.",
+      "Maps the aluminum rotary dial, 4 hardware top preset buttons, and capacitive touchscreen keys to a local Node.js/Express macOS companion server executing AppleScript macros.",
+      "Custom esbuild and archiver packager bundling assets for Chromium 100+ cast_shell into an installable WebUSB/WebBluetooth BridgeThing zip package.",
+      "Renders real-time Open-Meteo Brooklyn weather and Atlantic Av–Barclays Ctr NYC MTA subway status on the 3.97-inch 60Hz IPS touchscreen."
+    ],
+    technologies: ["JavaScript", "Node.js", "Express", "@bridgething/client", "esbuild", "AppleScript", "Embedded Linux", "WebUSB"],
+    githubUrl: "https://github.com/nikhilgrover/car-thing-deskthing",
+    featured: true,
+    metrics: [
+      { label: "Display Panel", value: "800×480 IPS 60Hz" },
+      { label: "Hardware Inputs", value: "Dial + 4 Presets" },
+      { label: "Target Runtime", value: "BridgeThing Linux" }
+    ]
+  },
+  {
+    id: "kindle-weather-display",
+    title: "Kindle 11th Gen E-Ink Weather & Transit Station",
+    tagline: "300 PPI monochrome E-Ink weather, clock & MTA dashboard with ES5 web kiosk and native framebuffer daemon",
+    category: "IoT & Hardware",
+    description: "Converts an Amazon Kindle 11th Generation (6-inch 300 PPI E Ink Carta 1200, 1448×1072) into a dedicated high-contrast weather station, digital clock, and NYC MTA transit display. Engineered with dual deployment modes: a zero-jailbreak strict-ES5 Firebase web kiosk and a jailbroken native framebuffer renderer with hardware RTC deep-sleep power management.",
+    architectureHighlights: [
+      "Engineered the cloud web kiosk in strict ES5 without ES6/ES2017 APIs to ensure reliable rendering and auto-refresh on the legacy Kindle Experimental WebKit browser.",
+      "Express and Puppeteer-Core backend rendering pixel-accurate 1448×1072 pure monochrome PNGs (/dashboard.png) with custom geometric SVG weather icons and Open-Meteo forecasts.",
+      "Native Kindle shell daemon supporting USB-C continuous mode (60s updates) and hardware rtcwake deep-sleep cycles delivering 2–4 weeks of battery life via eips blitting.",
+      "Includes automated macOS USB staging scripts alongside a complete LanguageBreak jailbreak guide and one-command GUI restore script."
+    ],
+    technologies: ["JavaScript (ES5)", "Node.js", "Express", "Puppeteer Core", "Firebase Hosting", "Open-Meteo API", "Shell / rtcwake", "E-Ink / eips"],
+    githubUrl: "https://github.com/nikhilgrover/kindle-weather-display",
+    liveUrl: "https://nikhil-kindle-weather.web.app",
+    featured: true,
+    metrics: [
+      { label: "E-Ink Resolution", value: "1448×1072 300PPI" },
+      { label: "Battery Autonomy", value: "2–4 Weeks (RTC)" },
+      { label: "Access Modes", value: "ES5 Web + eips" }
+    ]
+  },
+  {
+    id: "md-to-pdf",
+    title: "DocuCraft PDF: Markdown-to-PDF Studio & CLI",
+    tagline: "Live split-screen GFM document studio & headless Puppeteer CLI for vector resumes, HLDs, and RFCs",
+    category: "Full-Stack & Tools",
+    description: "A high-fidelity Markdown-to-PDF converter and live split-screen studio engineered for generating crisp, ATS-friendly software engineering resumes, High-Level System Architecture specs (HLD), and RFC proposals. Pairs an interactive React 19 web studio with deterministic print pagination and a headless Puppeteer Node CLI for batch terminal rendering.",
+    architectureHighlights: [
+      "Generates selectable native vector PDFs via custom @media print pagination and jsPDF client export, eliminating fuzzy raster canvas artifacts and orphan header splits.",
+      "Split-screen GitHub-Flavored Markdown editor powered by marked 15, highlight.js syntax highlighting, DOMPurify XSS sanitization, and visual <!-- pagebreak --> markers.",
+      "Granular typography and layout controls supporting US Letter/A4 paper, 5mm–35mm margins, 6 curated font families, 7 accent themes, and 5 built-in engineering presets.",
+      "Companion headless Node CLI (bin/cli.mjs) leveraging Puppeteer with automatic local browser detection and flag-driven formatting for terminal and CI conversions."
+    ],
+    technologies: ["React 19", "TypeScript", "Vite 6", "Tailwind CSS 4", "Puppeteer", "jsPDF", "marked", "DOMPurify"],
+    githubUrl: "https://github.com/nikhilgrover/md-to-pdf",
+    featured: true,
+    metrics: [
+      { label: "Output Fidelity", value: "Native Vector PDF" },
+      { label: "Built-in Presets", value: "5 Eng Templates" },
+      { label: "Execution Modes", value: "Web Studio + CLI" }
+    ]
+  },
   {
     id: "mta-feed",
     title: "NYC Subway Real-Time GTFS Telemetry & LED Sign",

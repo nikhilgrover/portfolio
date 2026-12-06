@@ -17,6 +17,39 @@
   },
   "featuredProjects": [
     {
+      "name": "dialforge",
+      "summary": "Horologically accurate custom watch builder & compatibility engine with 2D visualizer, Firestore price scanner, and GCP observability",
+      "github": "https://github.com/nikhilgrover/dialforge",
+      "liveUrl": "https://dial-forge.web.app"
+    },
+    {
+      "name": "fantasy-football-simulator",
+      "summary": "Interactive 15-round snake draft simulator and 500-season Monte Carlo H2H strategy benchmark lab with Box-Muller variance modeling",
+      "github": "https://github.com/nikhilgrover/fantasy-football-simulator",
+      "liveUrl": "https://fantasy-football-sim.web.app"
+    },
+    {
+      "name": "pi-homelab",
+      "summary": "Declarative Raspberry Pi 4 GitOps edge homelab with Docker Compose, Caddy TLS, AdGuard Home DNS sinkhole, Uptime Kuma, and Dozzle",
+      "github": "https://github.com/nikhilgrover/pi-homelab"
+    },
+    {
+      "name": "car-thing-deskthing",
+      "summary": "Repurposed Spotify Car Thing (Superbird) BridgeThing media controller, macOS hardware macro pad, and 800x480 IPS web kiosk",
+      "github": "https://github.com/nikhilgrover/car-thing-deskthing"
+    },
+    {
+      "name": "kindle-weather-display",
+      "summary": "Amazon Kindle 11th Gen 300 PPI E-Ink weather, clock, and MTA transit display with strict ES5 web kiosk and rtcwake framebuffer daemon",
+      "github": "https://github.com/nikhilgrover/kindle-weather-display",
+      "liveUrl": "https://nikhil-kindle-weather.web.app"
+    },
+    {
+      "name": "md-to-pdf",
+      "summary": "DocuCraft PDF: Live split-screen Markdown-to-PDF studio and headless Puppeteer CLI for ATS resumes, HLDs, and RFCs",
+      "github": "https://github.com/nikhilgrover/md-to-pdf"
+    },
+    {
       "name": "mta-feed",
       "summary": "Real-time NYC Subway GTFS Protocol Buffers Telemetry & LED Platform Sign with CircuitPython firmware",
       "github": "https://github.com/nikhilgrover/mta-feed",

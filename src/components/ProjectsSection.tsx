@@ -19,10 +19,12 @@ export const ProjectsSection: React.FC = () => {
 
   const categories = [
     'ALL',
-    'Real-Time Telemetry',
-    'Mobile & iOS',
-    'Distributed Systems',
+    'Full-Stack & Tools',
     'IoT & Hardware',
+    'Infrastructure & DevOps',
+    'Real-Time Telemetry',
+    'Distributed Systems',
+    'Mobile & iOS',
     'Audio & AI'
   ];
 
@@ -44,7 +46,7 @@ export const ProjectsSection: React.FC = () => {
             Featured Systems &amp; Projects
           </h2>
           <p className="text-sm sm:text-base text-zinc-400 max-w-2xl">
-            Architectural reference implementations engineered for high-concurrency throughput, low-latency binary streams, and Staff-level System Design standards.
+            Production systems, interactive full-stack tools, edge homelab infrastructure, and embedded hardware builds engineered for reliability and low-latency performance.
           </p>
 
           {/* Category Filter Chips */}
